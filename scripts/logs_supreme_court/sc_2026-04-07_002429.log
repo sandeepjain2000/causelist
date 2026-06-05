@@ -1,0 +1,21 @@
+00:24:29  📁  Saving PDFs to: C:\Users\sandeep\Downloads\Claudes\Causelist\scripts\downloads_supreme_court\2026-04-07
+00:24:29    🔗  Main Miscellaneous Bench-1           →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_J_1.pdf
+00:24:39    ✅  Saved: SC_2026-04-07_M_J_1.pdf  (1147.7 KB)
+00:24:40    🔗  Main Miscellaneous Bench-2           →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_J_2.pdf
+00:24:48    ✅  Saved: SC_2026-04-07_M_J_2.pdf  (588.4 KB)
+00:24:48    🔗  Chamber Matters-1                    →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_C_1.pdf
+00:24:48    ⚠️  Empty/non-PDF response for: Chamber Matters-1
+00:24:49    🔗  Chamber Matters-2                    →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_C_2.pdf
+00:24:49    ⚠️  Empty/non-PDF response for: Chamber Matters-2
+00:24:50    🔗  Single Judge-1                       →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_S_1.pdf
+00:24:50    ⚠️  Empty/non-PDF response for: Single Judge-1
+00:24:51    🔗  Single Judge-2                       →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_S_2.pdf
+00:24:51    ⚠️  Empty/non-PDF response for: Single Judge-2
+00:24:52    🔗  Registrar Matters                    →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_R_1.pdf
+00:25:00    ✅  Saved: SC_2026-04-07_M_R_1.pdf  (517.7 KB)
+00:25:01    🔗  Constitution/Special Bench-1         →  https://api.sci.gov.in/jonew/cl/2026-04-07/M_CC_1.pdf
+00:25:08    ✅  Saved: SC_2026-04-07_M_CC_1.pdf  (551.6 KB)
+00:25:09    🔗  Forenoon Bench-1                     →  https://api.sci.gov.in/jonew/cl/2026-04-07/F_J_1.pdf
+00:25:09    ⚠️  Empty/non-PDF response for: Forenoon Bench-1
+00:25:09    🔗  Advance Cause List                   →  https://api.sci.gov.in/jonew/cl/advance/2026-04-07/M_J.pdf
+00:25:19    ✅  Saved: SC_2026-04-07_M_J.pdf  (841.7 KB)

@@ -1,0 +1,55 @@
+2026-04-06 22:52:47,497 - ================================================================================
+2026-04-06 22:52:47,498 - REAL PDF URL FINDER - COURT 9
+2026-04-06 22:52:47,498 - ================================================================================
+2026-04-06 22:52:47,498 - 
+🔄 TRYING ALTERNATIVE DATE FORMATS...
+2026-04-06 22:52:50,790 - ❌ No valid PDFs found with automatic attempts
+2026-04-06 22:52:50,791 - 
+❌ Automatic attempts failed
+2026-04-06 22:52:50,791 - 
+╔══════════════════════════════════════════════════════════════════════════════╗
+║         HOW TO FIND THE REAL COURT 9 PDF URL (5 MINUTES)                     ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🔧 WHAT WE NEED: The actual URL that gets called when you click the PDF icon
+
+📋 STEPS TO CAPTURE THE REAL URL:
+
+STEP 1: Open Firefox Developer Tools
+   • Press F12 on your keyboard
+   • OR Right-click → "Inspect" (Q) → Click "Network" tab
+
+STEP 2: Go to Rajasthan High Court website
+   • Navigate to: https://hcraj.nic.in
+   • Click on "Cause List"
+   • Select "Jaipur Bench"
+   • Enter Date: 01/04/2026
+   • Click "Show Cause List"
+
+STEP 3: Clear the Network tab
+   • In Developer Tools, click the 🚫 (Clear) button in Network tab
+   • This removes old requests
+
+STEP 4: Click the PDF icon for Court 9
+   • Find "Court No. 9" in the list
+   • Click its PDF download button/icon
+
+STEP 5: Capture the URL
+   • Watch the Network tab - you'll see a request appear
+   • Look for a request ending in .pdf or containing "download"
+   • RIGHT-CLICK on that request → "Copy" → "Copy URL"
+
+STEP 6: Share the URL with me
+   • Paste the URL here
+   • I'll create a script that uses this exact pattern
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📸 ALTERNATIVE: If the above is too technical, just:
+
+   1. Download the PDF manually
+   2. Save it to the 'downloads' folder
+   3. The script will detect it
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+

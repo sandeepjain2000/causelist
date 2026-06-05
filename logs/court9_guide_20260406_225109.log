@@ -1,0 +1,95 @@
+2026-04-06 22:51:09,389 - ================================================================================
+2026-04-06 22:51:09,390 - COURT 9 CAUSELIST DOWNLOAD ASSISTANT
+2026-04-06 22:51:09,390 - Log file: logs\court9_guide_20260406_225109.log
+2026-04-06 22:51:09,390 - ================================================================================
+2026-04-06 22:51:09,392 - 
+📁 Found existing PDFs in download directory:
+2026-04-06 22:51:09,392 -   • court9_attempt1.pdf (7.9 KB)
+2026-04-06 22:51:09,392 -   • court9_attempt2.pdf (0.0 KB)
+2026-04-06 22:51:09,393 - 
+✅ Found 2 PDF(s) already downloaded!
+2026-04-06 22:51:09,394 -    📄 court9_attempt1.pdf
+2026-04-06 22:51:09,394 -    📄 court9_attempt2.pdf
+2026-04-06 22:51:09,395 - 
+📝 Created batch file: download_court9.bat
+2026-04-06 22:51:09,396 -    Run this file in Command Prompt to try direct downloads
+2026-04-06 22:51:09,396 - 
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    MANUAL DOWNLOAD INSTRUCTIONS - COURT 9                     ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📅 TARGET DATE: 01/04/2026
+🏛️  TARGET COURT: 9 (SB Civil Misc. Writ Petitions)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+METHOD 1: DIRECT WEBSITE (RECOMMENDED)
+────────────────────────────────────────────────────────────────────────────────
+
+STEP 1: Open Firefox and go to:
+   🔗 https://hcraj.nic.in
+
+STEP 2: Look for "Cause List" menu option (usually in top navigation)
+   💡 If you don't see it, look for "Daily Cause List" or "Causelist"
+
+STEP 3: Select "Jaipur Bench" from the dropdown
+
+STEP 4: Enter Date: 01/04/2026
+   Format: DD/MM/YYYY (01/04/2026)
+
+STEP 5: Click "Show Cause List" or "Submit"
+
+STEP 6: Look for "Court No. 9" or "COURT NO. 9" in the list
+   💡 Use Ctrl+F to search for "Court 9"
+
+STEP 7: Click the PDF icon (📄) or "Download" link next to Court 9
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+METHOD 2: eCOURTS PORTAL (ALTERNATIVE)
+────────────────────────────────────────────────────────────────────────────────
+
+STEP 1: Go to: 🔗 https://services.ecourts.gov.in/ecourtindia_v6/
+
+STEP 2: Click on "Cause List"
+
+STEP 3: Select:
+   • Court Type: High Court
+   • State: Rajasthan
+   • Bench: Jaipur
+
+STEP 4: Enter Date: 01/04/2026
+
+STEP 5: Select Court Number: 9
+
+STEP 6: Click "View Cause List"
+
+STEP 7: Download the PDF
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+METHOD 3: OFFICIAL MOBILE APP (EASIEST)
+────────────────────────────────────────────────────────────────────────────────
+
+📱 Android: Search "Rajasthan High Court eServices" on Google Play Store
+📱 iPhone: Search "Rajasthan High Court" on App Store
+
+Steps in App:
+   1. Open app → Select "Jaipur Bench"
+   2. Tap "Cause List"
+   3. Select Date: 01/04/2026
+   4. Filter by "Court 9"
+   5. Tap Download/PDF icon
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 TIPS:
+   • If date 01/04/2026 doesn't work, try 01-04-2026 or 01042026
+   • PDFs are usually named like: Court9_01042026.pdf
+   • Save the PDF to: C:\Users\sandeep\Downloads\Claudes\Caauselist\downloads
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2026-04-06 22:51:11,055 - 
+🌐 OPENING WEBSITES IN FIREFOX...
+2026-04-06 22:51:11,056 -   • Opening Rajasthan High Court Main: https://hcraj.nic.in

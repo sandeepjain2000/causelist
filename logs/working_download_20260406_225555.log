@@ -1,0 +1,29 @@
+2026-04-06 22:55:55,778 - ================================================================================
+2026-04-06 22:55:55,778 - COURT 9 CAUSELIST DOWNLOADER - WORKING VERSION
+2026-04-06 22:55:55,778 - ================================================================================
+2026-04-06 22:56:02,161 - 📡 Opening Rajasthan High Court Cause List page...
+2026-04-06 22:56:05,473 - ✅ Page loaded
+2026-04-06 22:56:05,473 - 🔍 Looking for date input field...
+2026-04-06 22:56:05,505 - ⚠️ Could not find date input field
+2026-04-06 22:56:05,506 - 🔍 Looking for submit button...
+2026-04-06 22:56:10,531 - 🔍 Looking for Court 9...
+2026-04-06 22:56:10,535 - 💾 Saved page source to page_source.html for debugging
+2026-04-06 22:56:10,555 - ❌ Could not find Court 9 link
+2026-04-06 22:56:10,555 - 
+📝 Manual intervention required:
+2026-04-06 22:56:10,556 -    The script saved the page source to 'page_source.html'
+2026-04-06 22:56:10,556 -    Please open this file and look for Court 9
+2026-04-06 22:58:04,739 - ✅ Found PDF: attempt_01-Apr-2026.pdf
+2026-04-06 22:58:13,360 - 
+================================================================================
+2026-04-06 22:58:13,361 - TRYING eCOURTS PORTAL (ALTERNATIVE METHOD)
+2026-04-06 22:58:13,361 - ================================================================================
+2026-04-06 22:58:37,201 - 🔍 Looking for Cause List...
+2026-04-06 22:58:39,781 - 🔍 Selecting High Court...
+2026-04-06 22:58:39,785 - ❌ Error in eCourts method: Message: Unable to locate element: //select[@name='courtType']; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:555:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
